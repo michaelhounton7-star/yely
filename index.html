@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yely guinee sarl — Bâtisseur d'avenir</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts for premium typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
+                    },
+                    colors: {
+                        sage: {
+                            50: '#f5f7f5',
+                            100: '#e7ebe6',
+                            200: '#ced7ce',
+                            300: '#a8b8a7',
+                            400: '#819680',
+                            500: '#6d836c', // Couleur signature: vert plante presque sèche / sauge authentique
+                            600: '#566955',
+                            700: '#465545',
+                            800: '#3a4639',
+                            900: '#313a30',
+                        },
+                        stone: {
+                            50: '#fafaf9',
+                            100: '#f5f5f4',
+                            200: '#e7e5e4',
+                            300: '#d6d3d1',
+                            400: '#a8a29e',
+                            800: '#292524',
+                            900: '#1c1917',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .premium-blur {
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+        }
+        .text-gradient {
+            background: linear-gradient(135deg, #1c1917 30%, #6d836c 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-900 font-sans antialiased selection:bg-sage-200">
+
+    <!-- BARRE DE NOTIFICATION COMMERCIALE -->
+    <div class="bg-sage-900 text-stone-100 py-2.5 px-4 text-xs font-medium tracking-wide text-center flex items-center justify-center gap-2">
+        <span class="w-1.5 h-1.5 bg-emerald-400 rounded-full animate-ping"></span>
+        <span>Projets immobiliers & parcelles à Sonfonia : Profitez de nos offres d'aménagement exclusives !</span>
+    </div>
+
+    <!-- NAVIGATION PREMIUM -->
+    <header class="sticky top-0 z-50 bg-white/80 premium-blur border-b border-stone-200/50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-22 flex items-center justify-between">
+            
+            <!-- Logo avec identité forte -->
+            <a href="#accueil" class="flex items-center gap-3 group">
+                <div class="w-12 h-12 bg-sage-500 rounded-2xl flex items-center justify-center text-white font-serif font-bold text-2xl shadow-lg shadow-sage-500/20 group-hover:rotate-6 transition-transform duration-300">
+                    Y
+                </div>
+                <div>
+                    <span id="nav-brand-name" class="text-xl font-bold tracking-tight text-stone-900 block leading-tight font-sans">Yely Guinee</span>
+                    <span id="nav-brand-suffix" class="text-[10px] text-sage-600 font-semibold tracking-[0.25em] uppercase block">sarl</span>
+                </div>
+            </a>
+            
+            <!-- Liens de Navigation -->
+            <nav class="hidden lg:flex items-center gap-10 text-sm font-semibold text-stone-600">
+                <a href="#accueil" class="hover:text-sage-600 transition-colors py-2 relative after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-0 hover:after:w-full after:bg-sage-500 after:transition-all">Accueil</a>
+                <a href="#services" class="hover:text-sage-600 transition-colors py-2 relative after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-0 hover:after:w-full after:bg-sage-500 after:transition-all">Nos Services</a>
+                <a href="#realisations" class="hover:text-sage-600 transition-colors py-2 relative after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-0 hover:after:w-full after:bg-sage-500 after:transition-all">Projets d'exception</a>
+                <a href="#a-propos" class="hover:text-sage-600 transition-colors py-2 relative after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-0 hover:after:w-full after:bg-sage-500 after:transition-all">À Propos</a>
+                <a href="#estimation" class="hover:text-sage-600 transition-colors py-2 relative after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-0 hover:after:w-full after:bg-sage-500 after:transition-all">Simulateur</a>
+            </nav>
+
+            <!-- Actions Directes -->
+            <div class="hidden sm:flex items-center gap-4">
+                <a href="tel:+224625239871" id="nav-tel-btn" class="inline-flex items-center gap-2 bg-stone-900 hover:bg-stone-800 text-stone-100 hover:text-white px-5 py-3 rounded-xl text-xs font-bold uppercase tracking-wider transition-all shadow-md shadow-stone-950/15">
+                    <svg class="w-4 h-4 text-sage-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                    <span>+224 625 23 98 71</span>
+                </a>
+            </div>
+
+            <!-- Mobile menu button -->
+            <button id="mobile-menu-toggle" class="lg:hidden p-2 rounded-xl text-stone-600 hover:bg-stone-100 focus:outline-none transition-colors">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"/></svg>
+            </button>
+        </div>
+
+        <!-- Menu Mobile Déroulant -->
+        <div id="mobile-menu" class="hidden lg:hidden border-t border-stone-200/50 bg-white px-4 py-6 space-y-4 shadow-inner">
+            <a href="#accueil" class="block font-semibold text-stone-800 hover:text-sage-600 transition-colors">Accueil</a>
+            <a href="#services" class="block font-semibold text-stone-800 hover:text-sage-600 transition-colors">Nos Services</a>
+            <a href="#realisations" class="block font-semibold text-stone-800 hover:text-sage-600 transition-colors">Projets d'exception</a>
+            <a href="#a-propos" class="block font-semibold text-stone-800 hover:text-sage-600 transition-colors">À Propos</a>
+            <a href="#estimation" class="block font-semibold text-stone-800 hover:text-sage-600 transition-colors">Simulateur de Devis</a>
+            <a href="tel:+224625239871" id="mobile-tel-btn" class="flex items-center justify-center gap-2 bg-sage-500 hover:bg-sage-600 text-white p-3 rounded-xl font-bold text-center">
+                Appeler +224 625 23 98 71
+            </a>
+        </div>
+    </header>
+
+    <!-- HERO BANNER CINE-EDITORIAL -->
+    <section id="accueil" class="relative bg-white overflow-hidden py-16 lg:py-28">
+        <!-- Subtils fonds décoratifs d'artisanat -->
+        <div class="absolute top-0 right-0 w-1/3 h-full bg-gradient-to-l from-sage-50/50 to-transparent pointer-events-none"></div>
+        <div class="absolute -top-40 -left-40 w-96 h-96 bg-sage-100/30 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+                
+                <!-- Zone de texte éditorial -->
+                <div class="lg:col-span-7 space-y-8 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 bg-sage-100/60 border border-sage-300/40 px-4 py-1.5 rounded-full text-sage-800 text-xs font-semibold uppercase tracking-wider">
+                        🌿 <span id="hero-slogan-badge">Bâtisseur d'avenir</span>
+                    </div>
+                    
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-serif font-bold text-stone-900 tracking-tight leading-[1.1]">
+                        Concevons l'architecture de vos <span class="text-gradient font-sans italic font-normal">ambitions</span> en Guinée
+                    </h1>
+                    
+                    <p id="hero-desc" class="text-base sm:text-lg text-stone-600 max-w-2xl mx-auto lg:mx-0 leading-relaxed font-light">
+                        De la vente de parcelles stratégiques sécurisées à la livraison de villas résidentielles prestigieuses, <strong class="font-medium text-stone-800">Yely guinee sarl</strong> façonne des cadres de vie d'exception avec rigueur et intégrité.
+                    </p>
+
+                    <!-- Chiffres clés flottants -->
+                    <div class="flex flex-wrap justify-center lg:justify-start gap-6 pt-2">
+                        <div class="flex items-center gap-3">
+                            <span class="text-3xl font-bold text-sage-500">0%</span>
+                            <span class="text-xs text-stone-500 uppercase tracking-wider font-semibold leading-tight">Litige Foncier<br>Garanti</span>
+                        </div>
+                        <div class="w-px h-10 bg-stone-300 hidden sm:block"></div>
+                        <div class="flex items-center gap-3">
+                            <span class="text-3xl font-bold text-sage-500">100%</span>
+                            <span class="text-xs text-stone-500 uppercase tracking-wider font-semibold leading-tight">Matériaux<br>Certifiés</span>
+                        </div>
+                    </div>
+
+                    <!-- Appels à l'action -->
+                    <div class="flex flex-col sm:flex-row justify-center lg:justify-start gap-4 pt-4">
+                        <a href="#services" class="bg-sage-500 hover:bg-sage-600 text-stone-50 hover:text-white font-semibold px-8 py-4 rounded-xl shadow-lg shadow-sage-500/25 transition-all text-center">
+                            Parcourir nos Services
+                        </a>
+                        <a href="#realisations" class="bg-stone-50 hover:bg-stone-100 text-stone-800 font-semibold px-8 py-4 rounded-xl transition-all text-center border border-stone-200">
+                            Voir nos réalisations
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Visuel d'ambiance haut de gamme -->
+                <div class="lg:col-span-5 relative">
+                    <div class="absolute -inset-1.5 bg-gradient-to-tr from-sage-500/20 to-transparent rounded-[2.5rem] blur-xl -z-10"></div>
+                    <div class="relative overflow-hidden rounded-[2rem] border border-stone-200/60 shadow-2xl bg-stone-100">
+                        <!-- Badge d'agence sur l'image -->
+                        <div class="absolute top-4 left-4 z-20 bg-white/90 premium-blur px-4 py-2 rounded-xl shadow-md border border-stone-100 flex items-center gap-2">
+                            <span class="w-2.5 h-2.5 bg-sage-500 rounded-full"></span>
+                            <span class="text-xs font-bold text-stone-800">Sonfonia, Conakry</span>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&q=80&w=800" alt="Villa Moderne Contemporaine" class="w-full h-[480px] object-cover hover:scale-105 transition-transform duration-700">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- LES ENGAGEMENTS / VALEURS -->
+    <section class="py-12 bg-stone-100 border-y border-stone-200/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="flex gap-4 items-start">
+                    <div class="w-10 h-10 bg-white rounded-xl flex items-center justify-center text-sage-600 shadow-sm border border-stone-200/40 flex-shrink-0">
+                        🛡️
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-stone-900 text-sm">Transparence Foncière</h4>
+                        <p class="text-stone-500 text-xs mt-1 leading-relaxed">Toutes nos parcelles sont vérifiées, cadastrées et purgées de tout droit de tiers.</p>
+                    </div>
+                </div>
+                <div class="flex gap-4 items-start">
+                    <div class="w-10 h-10 bg-white rounded-xl flex items-center justify-center text-sage-600 shadow-sm border border-stone-200/40 flex-shrink-0">
+                        ⚡
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-stone-900 text-sm">Réactivité & Respect</h4>
+                        <p class="text-stone-500 text-xs mt-1 leading-relaxed">Respect absolu des délais d'exécution pour vos chantiers de BTP ou vos raccordements hydrauliques.</p>
+                    </div>
+                </div>
+                <div class="flex gap-4 items-start">
+                    <div class="w-10 h-10 bg-white rounded-xl flex items-center justify-center text-sage-600 shadow-sm border border-stone-200/40 flex-shrink-0">
+                        🏗️
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-stone-900 text-sm">Normes Internationales</h4>
+                        <p class="text-stone-500 text-xs mt-1 leading-relaxed">Matériaux haute résistance et méthodes de génie civil modernes pour des structures pérennes.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CATALOGUE DES SERVICES AVEC EFFETS AVANCÉS -->
+    <section id="services" class="py-24 bg-stone-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+                <span class="text-xs font-bold tracking-[0.25em] text-sage-500 uppercase block">Expertises & Excellence</span>
+                <h2 class="text-3xl sm:text-4xl font-serif font-bold tracking-tight text-stone-900">Nos Secteurs d'Intervention</h2>
+                <div class="w-16 h-1 bg-sage-400 mx-auto rounded-full"></div>
+                <p class="text-stone-500 text-sm max-w-lg mx-auto">Découvrez comment nous valorisons et aménageons vos projets à travers nos départements spécialisés.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Service 1: Immobilier -->
+                <div class="bg-white rounded-[2rem] border border-stone-200/50 shadow-sm hover:shadow-xl transition-all duration-500 overflow-hidden flex flex-col justify-between group">
+                    <div class="p-8">
+                        <div class="w-12 h-12 bg-sage-50 rounded-2xl flex items-center justify-center text-sage-600 mb-6 group-hover:bg-sage-500 group-hover:text-white transition-all duration-300">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-stone-900">Immobilier & Parcelles</h3>
+                        <p class="text-stone-500 text-sm leading-relaxed mb-6">
+                            Acquérir un patrimoine en toute sérénité. Nous vendons des parcelles certifiées, des propriétés d'exception et des villas clés en main conçues par nos architectes.
+                        </p>
+                    </div>
+                    <div class="relative overflow-hidden h-48">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=600" alt="Villa d'architecte" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                </div>
+
+                <!-- Service 2: BTC / BTP -->
+                <div class="bg-white rounded-[2rem] border border-stone-200/50 shadow-sm hover:shadow-xl transition-all duration-500 overflow-hidden flex flex-col justify-between group">
+                    <div class="p-8">
+                        <div class="w-12 h-12 bg-sage-50 rounded-2xl flex items-center justify-center text-sage-600 mb-6 group-hover:bg-sage-500 group-hover:text-white transition-all duration-300">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-stone-900">Bâtiment & Travaux Publics</h3>
+                        <p class="text-stone-500 text-sm leading-relaxed mb-6">
+                            Nos équipes d'ingénieurs et de compagnons bâtissent des infrastructures durables : fondations renforcées, maçonnerie de pointe et finitions soignées.
+                        </p>
+                    </div>
+                    <div class="relative overflow-hidden h-48">
+                        <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&q=80&w=600" alt="Chantier de construction gros oeuvre" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                </div>
+
+                <!-- Service 3: Réalisation de forages -->
+                <div class="bg-white rounded-[2rem] border border-stone-200/50 shadow-sm hover:shadow-xl transition-all duration-500 overflow-hidden flex flex-col justify-between group">
+                    <div class="p-8">
+                        <div class="w-12 h-12 bg-sage-50 rounded-2xl flex items-center justify-center text-sage-600 mb-6 group-hover:bg-sage-500 group-hover:text-white transition-all duration-300">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-stone-900">Réalisation de Forages</h3>
+                        <p class="text-stone-500 text-sm leading-relaxed mb-6">
+                            L'accès à l'eau est essentiel. Nous réalisons des forages hydrogéologiques précis, équipés de systèmes de pompage solaire ou électriques fiables.
+                        </p>
+                    </div>
+                    <div class="relative overflow-hidden h-48">
+                        <img src="https://images.unsplash.com/photo-1542044896530-05d85be9b11a?auto=format&fit=crop&q=80&w=600" alt="Eau et forage industriel" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                </div>
+
+                <!-- Service 4: Lotissement -->
+                <div class="bg-white rounded-[2rem] border border-stone-200/50 shadow-sm hover:shadow-xl transition-all duration-500 overflow-hidden flex flex-col justify-between group">
+                    <div class="p-8">
+                        <div class="w-12 h-12 bg-sage-50 rounded-2xl flex items-center justify-center text-sage-600 mb-6 group-hover:bg-sage-500 group-hover:text-white transition-all duration-300">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"/></svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-stone-900">Aménagement & Lotissement</h3>
+                        <p class="text-stone-500 text-sm leading-relaxed mb-6">
+                            Valorisation d'espaces fonciers bruts. Découpage parcellaire, traçage de voies de circulation et raccordement aux différents réseaux techniques (VRD).
+                        </p>
+                    </div>
+                    <div class="relative overflow-hidden h-48">
+                        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=600" alt="Terrain vert et grand espace" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                </div>
+
+                <!-- Service 5: Nettoyage professionnel -->
+                <div class="bg-white rounded-[2rem] border border-stone-200/50 shadow-sm hover:shadow-xl transition-all duration-500 overflow-hidden flex flex-col justify-between group">
+                    <div class="p-8">
+                        <div class="w-12 h-12 bg-sage-50 rounded-2xl flex items-center justify-center text-sage-600 mb-6 group-hover:bg-sage-500 group-hover:text-white transition-all duration-300">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/></svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-stone-900">Nettoyage Professionnel</h3>
+                        <p class="text-stone-500 text-sm leading-relaxed mb-6">
+                            Remise en état après travaux, nettoyage industriel de grands bâtiments et entretien technique régulier de bureaux et locaux haut de gamme.
+                        </p>
+                    </div>
+                    <div class="relative overflow-hidden h-48">
+                        <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&q=80&w=600" alt="Personnel de nettoyage de vitres et sols" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                </div>
+
+                <!-- Service 6: Conseil Foncier -->
+                <div class="bg-white rounded-[2rem] border border-stone-200/50 shadow-sm hover:shadow-xl transition-all duration-500 overflow-hidden flex flex-col justify-between group">
+                    <div class="p-8">
+                        <div class="w-12 h-12 bg-sage-50 rounded-2xl flex items-center justify-center text-sage-600 mb-6 group-hover:bg-sage-500 group-hover:text-white transition-all duration-300">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-stone-900">Sécurisation & Conseils</h3>
+                        <p class="text-stone-500 text-sm leading-relaxed mb-6">
+                            Nous accompagnons la diaspora et les locaux dans leurs démarches de vérification d'actes d'achat, de bornage contradictoire et de titrage légal.
+                        </p>
+                    </div>
+                    <div class="relative overflow-hidden h-48">
+                        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&q=80&w=600" alt="Conseil et signature de contrat" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- GALERIE DES RÉALISATIONS (INTERACTIVE AVEC FILTRE ET MODALE) -->
+    <section id="realisations" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+                <div>
+                    <span class="text-xs font-bold tracking-[0.25em] text-sage-500 uppercase block mb-2">Galerie de Projets</span>
+                    <h2 class="text-3xl sm:text-4xl font-serif font-bold text-stone-900">Nos Réalisations Clés</h2>
+                </div>
+                <!-- Filtres Interactifs -->
+                <div class="flex flex-wrap gap-2 text-xs font-semibold">
+                    <button onclick="filterGallery('all')" class="gallery-filter-btn px-4 py-2.5 rounded-xl bg-sage-500 text-stone-50 transition-all" data-category="all">Tous</button>
+                    <button onclick="filterGallery('villa')" class="gallery-filter-btn px-4 py-2.5 rounded-xl bg-stone-100 hover:bg-stone-200 text-stone-700 transition-all" data-category="villa">Villas & Bâtiments</button>
+                    <button onclick="filterGallery('forage')" class="gallery-filter-btn px-4 py-2.5 rounded-xl bg-stone-100 hover:bg-stone-200 text-stone-700 transition-all" data-category="forage">Forages Hydrauliques</button>
+                    <button onclick="filterGallery('lotissement')" class="gallery-filter-btn px-4 py-2.5 rounded-xl bg-stone-100 hover:bg-stone-200 text-stone-700 transition-all" data-category="lotissement">Lotissements</button>
+                </div>
+            </div>
+
+            <!-- Grille de Projets -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8" id="gallery-grid">
+                
+                <!-- Projet 1: Villa de Prestige -->
+                <div class="gallery-item bg-stone-50 rounded-[2rem] overflow-hidden border border-stone-200/50 hover:shadow-lg transition-all duration-300 flex flex-col justify-between" data-type="villa">
+                    <div class="relative overflow-hidden h-64 group">
+                        <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&q=80&w=800" alt="Villa Sonfonia" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute top-4 left-4 bg-sage-500 text-white text-[10px] font-bold uppercase tracking-wider px-3 py-1.5 rounded-full">Villa</div>
+                    </div>
+                    <div class="p-6 space-y-3">
+                        <span class="text-xs text-sage-600 font-bold uppercase">Sonfonia Western Union</span>
+                        <h4 class="text-lg font-bold text-stone-900">Résidence Blanche S.</h4>
+                        <p class="text-stone-500 text-xs line-clamp-2">Construction complète de gros œuvre et finitions intérieures d'une villa à étage de 350 m².</p>
+                        <button onclick="openProjectModal('Résidence Blanche S.', 'Cette magnifique villa contemporaine de 350 m² a été intégralement bâtie et aménagée par Yely guinee sarl à Sonfonia. Le projet comprend 5 suites, un grand salon lumineux avec verrière, une cuisine haut de gamme, et une piscine d\'agrément intégrée aux terrasses. Les finitions s\'inspirent de l\'épuration minérale.', 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&q=80&w=800')" class="text-xs text-sage-600 hover:text-sage-700 font-bold flex items-center gap-1 pt-2">
+                            Découvrir le projet <span>→</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Projet 2: Forage résidentiel -->
+                <div class="gallery-item bg-stone-50 rounded-[2rem] overflow-hidden border border-stone-200/50 hover:shadow-lg transition-all duration-300 flex flex-col justify-between" data-type="forage">
+                    <div class="relative overflow-hidden h-64 group">
+                        <img src="https://images.unsplash.com/photo-1542044896530-05d85be9b11a?auto=format&fit=crop&q=80&w=800" alt="Forage Conakry" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute top-4 left-4 bg-sage-500 text-white text-[10px] font-bold uppercase tracking-wider px-3 py-1.5 rounded-full">Forage</div>
+                    </div>
+                    <div class="p-6 space-y-3">
+                        <span class="text-xs text-sage-600 font-bold uppercase">Ratoma Nord</span>
+                        <h4 class="text-lg font-bold text-stone-900">Unité de Forage Hydro-Solaire</h4>
+                        <p class="text-stone-500 text-xs line-clamp-2">Création d'un puits artésien à 65 mètres de profondeur avec adduction par pompe immergée alimentée par panneaux solaires.</p>
+                        <button onclick="openProjectModal('Unité de Forage Hydro-Solaire', 'Afin de sécuriser l\'accès à l\'eau potable d\'un micro-quartier en développement à Ratoma, nos experts ont implanté un forage de 65m de profondeur. Doté d\'un château d\'eau avec filtration par sédimentation et d\'un raccordement photovoltaïque 100% autonome.', 'https://images.unsplash.com/photo-1542044896530-05d85be9b11a?auto=format&fit=crop&q=80&w=800')" class="text-xs text-sage-600 hover:text-sage-700 font-bold flex items-center gap-1 pt-2">
+                            Découvrir le projet <span>→</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Projet 3: Lotissement de parcelles -->
+                <div class="gallery-item bg-stone-50 rounded-[2rem] overflow-hidden border border-stone-200/50 hover:shadow-lg transition-all duration-300 flex flex-col justify-between" data-type="lotissement">
+                    <div class="relative overflow-hidden h-64 group">
+                        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800" alt="Terrain viabilisé" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute top-4 left-4 bg-sage-500 text-white text-[10px] font-bold uppercase tracking-wider px-3 py-1.5 rounded-full">Lotissement</div>
+                    </div>
+                    <div class="p-6 space-y-3">
+                        <span class="text-xs text-sage-600 font-bold uppercase">Périphérie Conakry</span>
+                        <h4 class="text-lg font-bold text-stone-900">Aménagement Plaines Vertes</h4>
+                        <p class="text-stone-500 text-xs line-clamp-2">Aménagement, bornage et viabilisation complète d'un terrain brut de 15 hectares divisé en 40 parcelles raccordées.</p>
+                        <button onclick="openProjectModal('Aménagement Plaines Vertes', 'Ce projet d\'envergure consistait à transformer une plaine foncière brute de 15 hectares en un lotissement moderne organisé. Nos équipes ont assuré le nivellement, le tracé des voiries principales de 10m de large, la délimitation stricte par bornes béton homologuées et l\'obtention des certificats d\'urbanisme globaux.', 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800')" class="text-xs text-sage-600 hover:text-sage-700 font-bold flex items-center gap-1 pt-2">
+                            Découvrir le projet <span>→</span>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION INTERACTIVE : ESTIMATEUR DE BUDGET EXCLUSIF -->
+    <section id="estimation" class="py-24 bg-stone-100 border-y border-stone-200/50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-2xl mx-auto space-y-4 mb-16">
+                <span class="text-xs font-bold tracking-[0.25em] text-sage-500 uppercase block">Outil de Planification</span>
+                <h2 class="text-3xl font-serif font-bold text-stone-900">Simulateur Budgétaire de Chantier</h2>
+                <p class="text-stone-500 text-sm">Sélectionnez une prestation et ajustez les paramètres pour obtenir instantanément une estimation moyenne en GNF.</p>
+            </div>
+
+            <div class="bg-white border border-stone-200/60 rounded-[2.5rem] p-6 sm:p-12 shadow-xl relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-32 h-32 bg-sage-50 rounded-full blur-2xl pointer-events-none"></div>
+                
+                <form id="project-calculator" class="space-y-8 relative z-10" onsubmit="event.preventDefault();">
+                    
+                    <!-- Choix du Service principal -->
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-stone-700 mb-3">Sélectionnez le type de service :</label>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            
+                            <label class="border-2 border-sage-500 bg-sage-50/20 p-4 rounded-2xl flex items-center gap-3 cursor-pointer transition-all hover:bg-sage-50/40" id="label-calc-construction">
+                                <input type="radio" name="calc-service-radio" value="construction" checked onclick="switchCalcService('construction', 4500000)" class="w-4 h-4 text-sage-600 focus:ring-sage-500 border-stone-300">
+                                <div>
+                                    <span class="block text-sm font-bold text-stone-900">Construction / Villa</span>
+                                    <span class="text-[10px] text-stone-500">Maison individuelle (par m²)</span>
+                                </div>
+                            </label>
+
+                            <label class="border border-stone-200 p-4 rounded-2xl flex items-center gap-3 cursor-pointer transition-all hover:bg-stone-50" id="label-calc-forage">
+                                <input type="radio" name="calc-service-radio" value="forage" onclick="switchCalcService('forage', 25000000)" class="w-4 h-4 text-sage-600 focus:ring-sage-500 border-stone-300">
+                                <div>
+                                    <span class="block text-sm font-bold text-stone-900">Forage complet</span>
+                                    <span class="text-[10px] text-stone-500">Infrastructures & pompage</span>
+                                </div>
+                            </label>
+
+                            <label class="border border-stone-200 p-4 rounded-2xl flex items-center gap-3 cursor-pointer transition-all hover:bg-stone-50" id="label-calc-lotissement">
+                                <input type="radio" name="calc-service-radio" value="lotissement" onclick="switchCalcService('lotissement', 650000)" class="w-4 h-4 text-sage-600 focus:ring-sage-500 border-stone-300">
+                                <div>
+                                    <span class="block text-sm font-bold text-stone-900">Bornage & Lotissement</span>
+                                    <span class="text-[10px] text-stone-500">Parcelle / aménagement</span>
+                                </div>
+                            </label>
+
+                            <label class="border border-stone-200 p-4 rounded-2xl flex items-center gap-3 cursor-pointer transition-all hover:bg-stone-50" id="label-calc-nettoyage">
+                                <input type="radio" name="calc-service-radio" value="nettoyage" onclick="switchCalcService('nettoyage', 2000)" class="w-4 h-4 text-sage-600 focus:ring-sage-500 border-stone-300">
+                                <div>
+                                    <span class="block text-sm font-bold text-stone-900">Nettoyage de fin de chantier</span>
+                                    <span class="text-[10px] text-stone-500">Entretien industriel (par m²)</span>
+                                </div>
+                            </label>
+
+                        </div>
+                    </div>
+
+                    <!-- Dimension / Quantité ajustable -->
+                    <div id="qty-slider-container" class="space-y-4">
+                        <div class="flex justify-between items-center">
+                            <label id="calc-qty-label" class="block text-xs font-bold uppercase tracking-wider text-stone-700">Superficie totale au sol :</label>
+                            <span class="bg-sage-100 text-sage-800 text-sm font-bold px-3 py-1 rounded-lg" id="qty-val-display">120 m²</span>
+                        </div>
+                        <input type="range" id="calc-qty" min="30" max="600" value="120" step="5" oninput="onQtySliderChange()" class="w-full h-2 bg-stone-200 rounded-lg appearance-none cursor-pointer accent-sage-500">
+                        <div class="flex justify-between text-[10px] text-stone-400 font-semibold uppercase">
+                            <span id="qty-slider-min">30 m²</span>
+                            <span id="qty-slider-max">600 m²</span>
+                        </div>
+                    </div>
+
+                    <!-- Affichage de l'estimation budgétaire en GNF -->
+                    <div class="p-8 bg-stone-50 rounded-[2rem] border border-stone-200/50 flex flex-col md:flex-row items-center justify-between gap-6">
+                        <div class="text-center md:text-left space-y-1">
+                            <span class="text-xs font-bold tracking-wider text-stone-400 uppercase">Budget prévisionnel estimé :</span>
+                            <p class="text-xs text-stone-500 italic">*Prix estimatifs basés sur le coût moyen des matériaux de construction en Guinée (2026).</p>
+                        </div>
+                        <div class="text-center md:text-right">
+                            <span id="calc-total-amount" class="text-3xl sm:text-4xl font-black text-sage-600 block">-- GNF</span>
+                            <span class="text-[10px] text-sage-500/80 font-bold tracking-widest uppercase block mt-1">Prêt pour étude d'impact</span>
+                        </div>
+                    </div>
+
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION HISTOIRE & IDENTITÉ -->
+    <section id="a-propos" class="py-24 bg-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                
+                <!-- Récit Émergence -->
+                <div class="space-y-8">
+                    <span class="text-xs font-bold tracking-[0.25em] text-sage-500 uppercase block">Ancrage & Savoir-faire</span>
+                    <h3 class="text-3.5xl sm:text-4xl font-serif font-bold text-stone-900 leading-tight">Yely guinee sarl, l'ingénierie moderne à visage humain</h3>
+                    
+                    <div class="space-y-4 text-stone-600 text-sm leading-relaxed font-light">
+                        <p>
+                            Née de la volonté d'assainir et de moderniser le secteur de la construction et des transactions foncières en République de Guinée, notre entreprise accompagne les investisseurs, les résidents ainsi que la diaspora désireuse de bâtir en toute légitimité.
+                        </p>
+                        <p>
+                            Sous la direction d'équipes de techniciens chevronnés, nous offrons un interlocuteur unique pour la planification géométrique de vos parcelles, l'aménagement de voiries, la construction clé en main et l'approvisionnement en eau de vos résidences par forage.
+                        </p>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-6 pt-4">
+                        <div class="p-5 bg-stone-50 rounded-2xl border border-stone-200/40">
+                            <span class="text-xs font-bold text-stone-400 uppercase tracking-widest block mb-1">Localisation</span>
+                            <span id="about-location" class="text-sm font-bold text-stone-900">Sonfonia (Ratoma)</span>
+                        </div>
+                        <div class="p-5 bg-stone-50 rounded-2xl border border-stone-200/40">
+                            <span class="text-xs font-bold text-stone-400 uppercase tracking-widest block mb-1">Engagement</span>
+                            <span class="text-sm font-bold text-stone-900">Respect des Délais</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Collage visuel -->
+                <div class="relative">
+                    <div class="absolute -bottom-6 -left-6 w-72 h-72 bg-sage-50 rounded-full blur-3xl -z-10"></div>
+                    <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&q=80&w=800" alt="Chantier de construction de villa" class="w-full h-[440px] object-cover rounded-[2.5rem] shadow-xl border border-stone-200">
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- LIVRE D'OR INTERACTIF -->
+    <section class="py-24 bg-stone-50 border-t border-stone-200/50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center space-y-4 mb-12">
+                <span class="text-xs font-bold tracking-[0.25em] text-sage-500 uppercase block">Expériences Partagées</span>
+                <h2 class="text-3xl font-serif font-bold text-stone-900">Le Témoignage de nos Partenaires</h2>
+                <p class="text-stone-500 text-sm">Ils nous ont fait confiance pour sécuriser leurs projets de construction, de forage ou d'acquisition foncière.</p>
+            </div>
+
+            <!-- Grille des Témoignages -->
+            <div class="grid md:grid-cols-2 gap-8 mb-12" id="testimonials-container">
+                <div class="p-8 bg-white border border-stone-200/50 rounded-3xl shadow-sm space-y-4">
+                    <div class="flex items-center gap-1 text-amber-400 text-sm">★★★★★</div>
+                    <p class="text-stone-600 text-xs italic leading-relaxed">"Habitant à l'étranger, j'avais de grandes craintes concernant l'achat de parcelles à Conakry. Yely Guinee m'a accompagné du bornage jusqu'au certificat d'enregistrement de manière transparente. Je recommande fortement !"</p>
+                    <div>
+                        <span class="block text-xs font-bold text-stone-900">Mamadou Oury B.</span>
+                        <span class="text-[10px] text-stone-400">Diaspora France / Projet Sonfonia</span>
+                    </div>
+                </div>
+
+                <div class="p-8 bg-white border border-stone-200/50 rounded-3xl shadow-sm space-y-4">
+                    <div class="flex items-center gap-1 text-amber-400 text-sm">★★★★★</div>
+                    <p class="text-stone-600 text-xs italic leading-relaxed">"Le forage de notre domaine résidentiel a été réalisé en moins de 5 jours. Eau d'une clarté parfaite et équipe d'ingénieurs très méthodique. Excellent service B2B."</p>
+                    <div>
+                        <span class="block text-xs font-bold text-stone-900">Hadja Mariama S.</span>
+                        <span class="text-[10px] text-stone-400">Propriétaire Résidentielle / Ratoma</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ajouter un avis en direct -->
+            <div class="bg-white border border-stone-200 rounded-[2rem] p-6 sm:p-10 shadow-sm space-y-6">
+                <h4 class="text-md font-bold text-stone-900">Partagez votre avis ou retour d'expérience :</h4>
+                <form id="review-form" class="space-y-4" onsubmit="event.preventDefault(); submitReview();">
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <input type="text" id="review-author" required placeholder="Votre nom complet" class="bg-stone-50 border border-stone-200 rounded-xl px-4 py-3 text-xs focus:outline-none focus:border-sage-500 focus:ring-1 focus:ring-sage-500">
+                        <input type="text" id="review-project" required placeholder="Type de projet (ex: Achat parcelle, Forage...)" class="bg-stone-50 border border-stone-200 rounded-xl px-4 py-3 text-xs focus:outline-none focus:border-sage-500 focus:ring-1 focus:ring-sage-500">
+                    </div>
+                    <textarea id="review-comment" required rows="3" placeholder="Votre message..." class="w-full bg-stone-50 border border-stone-200 rounded-xl px-4 py-3 text-xs focus:outline-none focus:border-sage-500 focus:ring-1 focus:ring-sage-500"></textarea>
+                    
+                    <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
+                        <div class="flex items-center gap-2">
+                            <span class="text-xs font-bold text-stone-500">Votre évaluation :</span>
+                            <select id="review-stars" class="bg-stone-50 border border-stone-200 rounded-lg px-3 py-1.5 text-xs text-amber-500 font-bold focus:outline-none focus:border-sage-500">
+                                <option value="5">★★★★★ (5/5)</option>
+                                <option value="4">★★★★☆ (4/5)</option>
+                                <option value="3">★★★☆☆ (3/5)</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="w-full sm:w-auto bg-sage-500 hover:bg-sage-600 text-white font-semibold text-xs px-6 py-3 rounded-xl transition-all">
+                            Publier mon avis
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECTION CONTACT & INFOS PRATIQUES -->
+    <section id="contact" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-12">
+            
+            <!-- Formulaire de contact moderne -->
+            <div class="lg:col-span-7 space-y-6">
+                <div>
+                    <h2 class="text-3xl font-serif font-bold text-stone-900">Planifier un entretien technique</h2>
+                    <p class="text-stone-500 text-xs mt-1">Laissez-nous vos coordonnées, nos chefs de projets vous recontactent sous 24h ouvrées.</p>
+                </div>
+
+                <form id="contact-form" class="space-y-4" onsubmit="event.preventDefault(); submitContactForm();">
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-[10px] font-bold uppercase tracking-wider text-stone-500 mb-2">Votre Nom Complet</label>
+                            <input type="text" id="contact-name" required class="w-full bg-stone-50 border border-stone-200 rounded-xl px-4 py-3.5 text-xs focus:outline-none focus:border-sage-500 focus:ring-1 focus:ring-sage-500">
+                        </div>
+                        <div>
+                            <label class="block text-[10px] font-bold uppercase tracking-wider text-stone-500 mb-2">Votre Numéro de Téléphone</label>
+                            <input type="tel" id="contact-tel" required class="w-full bg-stone-50 border border-stone-200 rounded-xl px-4 py-3.5 text-xs focus:outline-none focus:border-sage-500 focus:ring-1 focus:ring-sage-500">
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <label class="block text-[10px] font-bold uppercase tracking-wider text-stone-500 mb-2">Votre Adresse de Messagerie</label>
+                        <input type="email" id="contact-email" required class="w-full bg-stone-50 border border-stone-200 rounded-xl px-4 py-3.5 text-xs focus:outline-none focus:border-sage-500 focus:ring-1 focus:ring-sage-500">
+                    </div>
+
+                    <div>
+                        <label class="block text-[10px] font-bold uppercase tracking-wider text-stone-500 mb-2">Type de Prestation Souhaitée</label>
+                        <select id="contact-service" class="w-full bg-stone-50 border border-stone-200 rounded-xl px-4 py-3.5 text-xs focus:outline-none focus:border-sage-500 focus:ring-1 focus:ring-sage-500">
+                            <option value="Achat de parcelle">Acquisition / Achat de parcelles</option>
+                            <option value="Construction">Construction de maison / Villa d'architecte</option>
+                            <option value="Forage">Forage d'eau résidentiel ou industriel</option>
+                            <option value="Lotissement">Aménagement foncier et lotissements</option>
+                            <option value="Nettoyage">Service de nettoyage professionnel</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-[10px] font-bold uppercase tracking-wider text-stone-500 mb-2">Description du Projet</label>
+                        <textarea id="contact-msg" rows="5" required placeholder="Indiquez vos besoins précis, contraintes, lieu du projet..." class="w-full bg-stone-50 border border-stone-200 rounded-xl px-4 py-3.5 text-xs focus:outline-none focus:border-sage-500 focus:ring-1 focus:ring-sage-500"></textarea>
+                    </div>
+
+                    <button type="submit" class="w-full bg-sage-500 hover:bg-sage-600 text-stone-50 hover:text-white font-bold text-xs uppercase tracking-wider py-4 rounded-xl transition-all shadow-lg shadow-sage-500/10">
+                        Soumettre ma demande de devis gratuit
+                    </button>
+
+                    <div id="contact-feedback" class="hidden text-xs font-semibold p-4 rounded-xl text-center"></div>
+                </form>
+            </div>
+
+            <!-- Fiche de Renseignements Officiels -->
+            <div class="lg:col-span-5 bg-stone-50 border border-stone-200/60 rounded-[2rem] p-8 space-y-8 flex flex-col justify-between">
+                
+                <div class="space-y-6">
+                    <div>
+                        <span id="card-brand-name" class="text-2xl font-serif font-bold text-stone-900 block leading-tight">Yely Guinee sarl</span>
+                        <span id="card-brand-slogan" class="text-xs text-sage-600 font-semibold tracking-wider uppercase">Bâtisseur d'avenir</span>
+                    </div>
+
+                    <div class="space-y-5 text-xs">
+                        
+                        <!-- Localisation -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-8 h-8 bg-white border border-stone-200 rounded-xl flex items-center justify-center text-sage-500 flex-shrink-0">
+                                📍
+                            </div>
+                            <div>
+                                <span class="block font-bold text-stone-800">Siège social :</span>
+                                <p id="card-location" class="text-stone-500 mt-0.5 leading-relaxed">Sonfonia western union (Commune de Ratoma), Guinée Conakry</p>
+                            </div>
+                        </div>
+
+                        <!-- Téléphone -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-8 h-8 bg-white border border-stone-200 rounded-xl flex items-center justify-center text-sage-500 flex-shrink-0">
+                                📞
+                            </div>
+                            <div>
+                                <span class="block font-bold text-stone-800">Téléphone permanent :</span>
+                                <a href="tel:+224625239871" id="card-tel" class="text-sage-600 hover:underline font-semibold mt-0.5 block">+224 625 23 98 71</a>
+                            </div>
+                        </div>
+
+                        <!-- Mail -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-8 h-8 bg-white border border-stone-200 rounded-xl flex items-center justify-center text-sage-500 flex-shrink-0">
+                                ✉️
+                            </div>
+                            <div>
+                                <span class="block font-bold text-stone-800">Support par courriel :</span>
+                                <a href="mailto:yeliguinee1@gmail.com" id="card-email" class="text-sage-600 hover:underline font-semibold mt-0.5 block">yeliguinee1@gmail.com</a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="pt-6 border-t border-stone-200/60 text-[11px] text-stone-500 leading-relaxed">
+                    <p class="font-bold text-stone-700 uppercase mb-2">Informations Réglementaires</p>
+                    <p>Enregistrée au registre du commerce de Conakry. Les devis, études topographiques préliminaires et analyses d'implantation de forages sont entièrement réalisés par notre personnel qualifié.</p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER PREMIUM -->
+    <footer class="bg-stone-900 text-stone-400 py-16 border-t border-stone-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-12 mb-12">
+                <div class="space-y-4">
+                    <span id="footer-brand-name" class="text-white font-bold text-lg block">Yely guinee sarl</span>
+                    <p id="footer-brand-slogan" class="text-xs text-stone-500 leading-relaxed">Un aménagement sain, des constructions durables, un avenir sécurisé en République de Guinée.</p>
+                </div>
+                <div>
+                    <span class="text-white font-semibold text-xs uppercase tracking-wider block mb-4">Secteurs</span>
+                    <ul class="space-y-2.5 text-xs">
+                        <li><a href="#services" class="hover:text-white transition-colors">Vente de Parcelles</a></li>
+                        <li><a href="#services" class="hover:text-white transition-colors">Génie Civil / BTP</a></li>
+                        <li><a href="#services" class="hover:text-white transition-colors">Forage & Eau</a></li>
+                        <li><a href="#services" class="hover:text-white transition-colors">Lotissements urbains</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <span class="text-white font-semibold text-xs uppercase tracking-wider block mb-4">Entreprise</span>
+                    <ul class="space-y-2.5 text-xs">
+                        <li><a href="#a-propos" class="hover:text-white transition-colors">Notre Mission</a></li>
+                        <li><a href="#realisations" class="hover:text-white transition-colors">Nos Réalisations</a></li>
+                        <li><a href="#estimation" class="hover:text-white transition-colors">Simulateur d'estimation</a></li>
+                        <li><a href="#contact" class="hover:text-white transition-colors">Contactez-nous</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <span class="text-white font-semibold text-xs uppercase tracking-wider block mb-4">Localisation</span>
+                    <p class="text-xs text-stone-500 leading-relaxed">Sonfonia western union (Commune de Ratoma)<br>Guinée Conakry</p>
+                </div>
+            </div>
+            
+            <div class="pt-8 border-t border-stone-800 flex flex-col sm:flex-row items-center justify-between gap-6 text-[11px] text-stone-500">
+                <span>© 2026 Yely guinee sarl. Tous droits réservés.</span>
+                <div class="flex gap-6">
+                    <a href="#accueil" class="hover:text-white transition-colors">Haut de page</a>
+                    <span class="text-stone-700">|</span>
+                    <span class="hover:text-white transition-colors">Mentions Légales</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- FENÊTRE MODALE IMMERSIVE POUR LES PROJETS -->
+    <div id="project-modal" class="fixed inset-0 z-50 hidden bg-stone-900/60 premium-blur flex items-center justify-center p-4 sm:p-6">
+        <div class="bg-white rounded-[2.5rem] overflow-hidden max-w-2xl w-full border border-stone-200/50 shadow-2xl relative">
+            <button onclick="closeProjectModal()" class="absolute top-4 right-4 bg-stone-100 hover:bg-stone-200 text-stone-800 w-10 h-10 rounded-full flex items-center justify-center font-bold text-lg transition-colors focus:outline-none">
+                ✕
+            </button>
+            <div class="relative h-64 sm:h-80 bg-stone-100">
+                <img id="modal-project-img" src="" alt="Détail Projet" class="w-full h-full object-cover">
+            </div>
+            <div class="p-8 space-y-4">
+                <h3 id="modal-project-title" class="text-2xl font-serif font-bold text-stone-900">Titre du Projet</h3>
+                <p id="modal-project-desc" class="text-stone-600 text-sm leading-relaxed">Description détaillée du projet et de l'impact de l'ingénierie Yely Guinee Sarl.</p>
+                <div class="pt-4 flex flex-col sm:flex-row justify-between items-center gap-4">
+                    <a id="modal-tel-link" href="tel:+224625239871" class="w-full sm:w-auto bg-sage-500 hover:bg-sage-600 text-white font-semibold text-xs px-6 py-3.5 rounded-xl text-center transition-all">
+                        Contacter un expert pour ce projet
+                    </a>
+                    <button onclick="closeProjectModal()" class="w-full sm:w-auto border border-stone-200 hover:bg-stone-50 text-stone-700 font-semibold text-xs px-6 py-3.5 rounded-xl transition-all">
+                        Fermer l'aperçu
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- LOGIQUE DE PILOTAGE INTERACTIF JAVASCRIPT -->
+    <script>
+        // CONFIGURATION ET INFOS CENTRALISÉES (Paramétrable via URLSearchParams)
+        const DEFAULT_CONFIG = {
+            nom: "Yely guinee sarl",
+            slogan: "Batisseur d'avenir",
+            tel: "+224 625 23 98 71",
+            email: "yeliguinee1@gmail.com",
+            location: "Sonfonia western union (Commune de Ratoma) Guinée Conakry"
+        };
+
+        // Fonction d'extraction et de remplacement à chaud des infos via les paramètres d'URL (URLSearchParams)
+        function loadParamsConfig() {
+            const params = new URLSearchParams(window.location.search);
+            const activeConfig = {
+                nom: params.get('nom') || DEFAULT_CONFIG.nom,
+                slogan: params.get('slogan') || DEFAULT_CONFIG.slogan,
+                tel: params.get('tel') || DEFAULT_CONFIG.tel,
+                email: params.get('email') || DEFAULT_CONFIG.email,
+                location: params.get('location') || DEFAULT_CONFIG.location
+            };
+
+            // Remplacement dynamique dans l'ensemble des éléments identifiés du DOM
+            document.title = `${activeConfig.nom} — ${activeConfig.slogan}`;
+            
+            // Header
+            document.getElementById('nav-brand-name').textContent = activeConfig.nom;
+            document.getElementById('nav-brand-suffix').textContent = activeConfig.slogan;
+            document.getElementById('nav-tel-btn').href = `tel:${activeConfig.tel.replace(/\s+/g, '')}`;
+            document.getElementById('nav-tel-btn').querySelector('span').textContent = activeConfig.tel;
+            document.getElementById('mobile-tel-btn').href = `tel:${activeConfig.tel.replace(/\s+/g, '')}`;
+            document.getElementById('mobile-tel-btn').textContent = `Appeler ${activeConfig.tel}`;
+
+            // Hero & About
+            document.getElementById('hero-slogan-badge').textContent = activeConfig.slogan;
+            document.getElementById('about-location').textContent = activeConfig.location.split('(')[0].trim();
+
+            // Contact Card
+            document.getElementById('card-brand-name').textContent = activeConfig.nom;
+            document.getElementById('card-brand-slogan').textContent = activeConfig.slogan;
+            document.getElementById('card-location').textContent = activeConfig.location;
+            document.getElementById('card-tel').href = `tel:${activeConfig.tel.replace(/\s+/g, '')}`;
+            document.getElementById('card-tel').textContent = activeConfig.tel;
+            document.getElementById('card-email').href = `mailto:${activeConfig.email}`;
+            document.getElementById('card-email').textContent = activeConfig.email;
+            
+            // Modale
+            document.getElementById('modal-tel-link').href = `tel:${activeConfig.tel.replace(/\s+/g, '')}`;
+
+            // Footer
+            document.getElementById('footer-brand-name').textContent = activeConfig.nom;
+            document.getElementById('footer-brand-slogan').textContent = `Un aménagement sain, des constructions durables, un avenir sécurisé : ${activeConfig.slogan}`;
+
+            return activeConfig;
+        }
+
+        // Variable contenant les données actives du site
+        const SITE_DATA = loadParamsConfig();
+
+        // GESTION DU MENU MOBILE DE NAVIGATION
+        const menuToggle = document.getElementById('mobile-menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // GESTION DU FILTRE DE LA GALERIE DE PROJETS
+        function filterGallery(category) {
+            // Mettre à jour l'apparence des boutons de filtrage
+            const filterButtons = document.querySelectorAll('.gallery-filter-btn');
+            filterButtons.forEach(btn => {
+                const btnCat = btn.getAttribute('data-category');
+                if (btnCat === category) {
+                    btn.className = "gallery-filter-btn px-4 py-2.5 rounded-xl bg-sage-500 text-stone-50 transition-all";
+                } else {
+                    btn.className = "gallery-filter-btn px-4 py-2.5 rounded-xl bg-stone-100 hover:bg-stone-200 text-stone-700 transition-all";
+                }
+            });
+
+            // Masquer ou afficher les projets correspondants
+            const items = document.querySelectorAll('.gallery-item');
+            items.forEach(item => {
+                const itemType = item.getAttribute('data-type');
+                if (category === 'all' || itemType === category) {
+                    item.style.display = 'flex';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        }
+
+        // GESTION DES MODALES IMMERSIVES DE PROJET
+        const pModal = document.getElementById('project-modal');
+        const mImg = document.getElementById('modal-project-img');
+        const mTitle = document.getElementById('modal-project-title');
+        const mDesc = document.getElementById('modal-project-desc');
+
+        function openProjectModal(title, desc, imgSrc) {
+            mImg.src = imgSrc;
+            mImg.alt = title;
+            mTitle.textContent = title;
+            mDesc.textContent = desc;
+            pModal.classList.remove('hidden');
+        }
+
+        function closeProjectModal() {
+            pModal.classList.add('hidden');
+        }
+
+        // GESTION DU ESTIMATEUR DE BUDGET DE CHANTIER (SIMULATEUR DEVIS)
+        let activeCalcPrice = 4500000; // Tarif par défaut par m² pour construction
+        let activeCalcType = 'construction';
+
+        function switchCalcService(serviceType, basePrice) {
+            activeCalcType = serviceType;
+            activeCalcPrice = basePrice;
+
+            // Ajuster visuellement la bordure des boutons-radios personnalisés
+            const types = ['construction', 'forage', 'lotissement', 'nettoyage'];
+            types.forEach(type => {
+                const element = document.getElementById(`label-calc-${type}`);
+                if (type === serviceType) {
+                    element.className = "border-2 border-sage-500 bg-sage-50/20 p-4 rounded-2xl flex items-center gap-3 cursor-pointer transition-all hover:bg-sage-50/40";
+                } else {
+                    element.className = "border border-stone-200 p-4 rounded-2xl flex items-center gap-3 cursor-pointer transition-all hover:bg-stone-50";
+                }
+            });
+
+            // Ajuster les curseurs ou champs en fonction du service
+            const sliderContainer = document.getElementById('qty-slider-container');
+            const slider = document.getElementById('calc-qty');
+            const qtyLabel = document.getElementById('calc-qty-label');
+            const displayQty = document.getElementById('qty-val-display');
+
+            if (serviceType === 'construction') {
+                sliderContainer.style.display = 'block';
+                slider.min = "30";
+                slider.max = "600";
+                slider.step = "5";
+                slider.value = "120";
+                qtyLabel.textContent = "Superficie totale de la villa :";
+                displayQty.textContent = "120 m²";
+                document.getElementById('qty-slider-min').textContent = "30 m²";
+                document.getElementById('qty-slider-max').textContent = "600 m²";
+            } else if (serviceType === 'forage') {
+                sliderContainer.style.display = 'none'; // Le forage est estimé sur un forfait moyen de départ
+            } else if (serviceType === 'lotissement') {
+                sliderContainer.style.display = 'block';
+                slider.min = "1";
+                slider.max = "100";
+                slider.step = "1";
+                slider.value = "4";
+                qtyLabel.textContent = "Nombre de parcelles à borner/lotir :";
+                displayQty.textContent = "4 parcelles";
+                document.getElementById('qty-slider-min').textContent = "1 parcelle";
+                document.getElementById('qty-slider-max').textContent = "100 parcelles";
+            } else if (serviceType === 'nettoyage') {
+                sliderContainer.style.display = 'block';
+                slider.min = "50";
+                slider.max = "1000";
+                slider.step = "10";
+                slider.value = "150";
+                qtyLabel.textContent = "Surface totale à nettoyer :";
+                displayQty.textContent = "150 m²";
+                document.getElementById('qty-slider-min').textContent = "50 m²";
+                document.getElementById('qty-slider-max').textContent = "1000 m²";
+            }
+
+            calculateTotal();
+        }
+
+        function onQtySliderChange() {
+            const slider = document.getElementById('calc-qty');
+            const displayQty = document.getElementById('qty-val-display');
+            
+            if (activeCalcType === 'construction' || activeCalcType === 'nettoyage') {
+                displayQty.textContent = `${slider.value} m²`;
+            } else if (activeCalcType === 'lotissement') {
+                displayQty.textContent = `${slider.value} parcelle${slider.value > 1 ? 's' : ''}`;
+            }
+
+            calculateTotal();
+        }
+
+        function calculateTotal() {
+            const totalAmountEl = document.getElementById('calc-total-amount');
+            let total = 0;
+
+            if (activeCalcType === 'forage') {
+                // Forfait forage direct
+                total = activeCalcPrice;
+            } else {
+                const quantity = parseFloat(document.getElementById('calc-qty').value) || 1;
+                total = activeCalcPrice * quantity;
+            }
+
+            // Affichage formaté en Franc Guinéen (GNF)
+            totalAmountEl.textContent = new Intl.NumberFormat('fr-GN', {
+                style: 'currency',
+                currency: 'GNF',
+                maximumFractionDigits: 0
+            }).format(total);
+        }
+
+        // Lancement immédiat de l'estimation de départ
+        calculateTotal();
+
+        // GESTION DU LIVRE D'OR (AJOUT DE TÉMOIGNAGES EN DIRECT)
+        function submitReview() {
+            const author = document.getElementById('review-author').value.trim();
+            const project = document.getElementById('review-project').value.trim();
+            const comment = document.getElementById('review-comment').value.trim();
+            const starsSelect = document.getElementById('review-stars');
+            const starsVal = parseInt(starsSelect.value);
+
+            if (!author || !project || !comment) return;
+
+            // Création visuelle d'un nouveau bloc de retour
+            const starsStr = "★".repeat(starsVal) + "☆".repeat(5 - starsVal);
+            
+            const newCard = document.createElement('div');
+            newCard.className = "p-8 bg-white border border-sage-200 rounded-3xl shadow-md space-y-4 animate-fade-in";
+            newCard.innerHTML = `
+                <div class="flex items-center gap-1 text-amber-400 text-sm">${starsStr}</div>
+                <p class="text-stone-600 text-xs italic leading-relaxed">"${comment}"</p>
+                <div>
+                    <span class="block text-xs font-bold text-stone-900">${author}</span>
+                    <span class="text-[10px] text-sage-500 font-semibold uppercase">${project}</span>
+                </div>
+            `;
+
+            // Injection en tête de liste
+            const container = document.getElementById('testimonials-container');
+            container.insertBefore(newCard, container.firstChild);
+
+            // Effacer le formulaire
+            document.getElementById('review-form').reset();
+        }
+
+        // GESTION ET RETOUR FORMULAIRE DE CONTACT
+        function submitContactForm() {
+            const name = document.getElementById('contact-name').value.trim();
+            const feedbackEl = document.getElementById('contact-feedback');
+
+            // Nettoyer les classes
+            feedbackEl.className = "hidden text-xs font-semibold p-4 rounded-xl text-center";
+
+            // Simuler l'envoi
+            feedbackEl.classList.remove('hidden');
+            feedbackEl.classList.add('block', 'bg-sage-50', 'text-sage-800', 'border', 'border-sage-200');
+            feedbackEl.textContent = `✓ Merci ${name}. Votre demande de devis pour Yely Guinee Sarl a bien été transmise à notre secrétariat commercial. Nous vous recontacterons très vite.`;
+
+            // Réinitialiser le formulaire
+            document.getElementById('contact-form').reset();
+
+            // Masquer l'information après 7 secondes
+            setTimeout(() => {
+                feedbackEl.classList.add('hidden');
+            }, 7000);
+        }
+    </script>
+</body>
+</html>
